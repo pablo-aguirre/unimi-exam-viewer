@@ -1,0 +1,5 @@
+{
+  "name": "Exam Schedule Viewer",
+  "description": "A web application to view university exam schedules for a specific degree course by fetching data from an external API.",
+  "requestFramePermissions": []
+}
